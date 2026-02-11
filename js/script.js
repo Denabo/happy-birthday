@@ -24,8 +24,8 @@ $('#play').click(function () {
 });
 var typed = new Typed("#typed", {
     stringsElement: '#typed-strings',
-    typeSpeed: 30,
-    backSpeed: 10,
+    typeSpeed: 50,
+    backSpeed: 25,
     loop: true
 });
 var retina = window.devicePixelRatio,
